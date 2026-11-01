@@ -1,0 +1,6 @@
+[amdrocm-stable]
+name=ROCm 10.1.0
+baseurl=https://stable.repo.amd.com/rocm/core/packages/rhel10/x86_64
+enabled=1
+gpgcheck=1
+gpgkey=https://stable.repo.amd.com/rocm/gpg/packages.gpg
